@@ -13,7 +13,7 @@ nasm -f obj programa.asm -o programa.obj
 alink programa.obj -oEXE -o programa.exe -entry main
 
 ## Ejecución
-programa.exe
+programa.asm
 
 ## Evidencias
 Agregar capturas en la carpeta /capturas
